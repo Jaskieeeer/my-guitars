@@ -1,0 +1,10 @@
+
+ [ 
+  {
+    "id": 1,
+    "name": "Fender Stratocaster",
+    "description": "The classic rock icon with a bright, cutting tone and versatile single coil pickup configuration.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/1958_Fender_Stratocaster.jpg/640px-1958_Fender_Stratocaster.jpg",
+    "rating": 4
+  }
+]
